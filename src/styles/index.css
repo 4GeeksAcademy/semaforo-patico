@@ -8,4 +8,49 @@
     
     import 'relative/path/to/stylesheet.scss';
 
-*/
+*/  
+
+.selected {
+    box-shadow: 0 0 20px white;
+}
+
+.CajadeLuz {
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.Poste {
+    width: 20px;
+    height: 150px;
+    background-color: black;
+    margin: auto;
+}
+.Luzred {
+    width: 80px;
+    height: 80px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+.Luzyellow {
+    width: 80px;
+    height: 80px;
+    background-color: yellow;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+.Luzgreen {
+    width: 80px;
+    height: 80px;
+    background-color: green;
+    border-radius: 50%;
+    margin: 10px;
+}
